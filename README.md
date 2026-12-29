@@ -1,6 +1,6 @@
 # Pilina Walk
 
-![Pilina Walk](assets/cover.svg)
+![Pilina Walk](assets/cover.jpg)
 
 
 A free, self-guided walk at Kualoa Ranch about pilina, the relationships that connect the Polynesian islands through voyaging, language, food, and shared practices.
@@ -12,3 +12,5 @@ Thank you to Chelsee for pushing the walking tour idea forward.
 Live: https://sabertoothlyon.github.io/pilinawalk/
 
 Themes: Original, Vessel Ops, Pirate, Vice Sunset, Kualoa, and Plain — switchable in the corner picker, choice remembered on-device.
+
+Themes: Vessel Ops is the default; Original, Pirate, Vice Sunset, Kualoa, and Plain are selectable in the corner picker.

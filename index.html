@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script id="ktheme-early">(function(){try{var v=localStorage.getItem('ktheme-'+location.pathname);if(v&&v!=='original')document.documentElement.setAttribute('data-ktheme',v)}catch(e){}})();</script>
+<head><script id="ktheme-early">(function(){try{var v=localStorage.getItem('ktheme-'+location.pathname)||'vessel';if(v&&v!=='original')document.documentElement.setAttribute('data-ktheme',v)}catch(e){document.documentElement.setAttribute('data-ktheme','vessel')}})();</script>
 <meta charset="utf-8">
 <title>Pilina Walk (Islands loop) – Kualoa Ranch concept map</title>
 <meta name="claude:search" content="Interactive concept map of a free self-guided walking tour at Kualoa Ranch, Oʻahu, called the Pilina Walk. The walk is a loop that starts and ends at the same spot. After a welcome, the first stops each feature one island culture (Hawaiʻi, Tahiti, Aotearoa, Rapa Nui, Sāmoa, Tonga) with a note on how it connects to the others, and the return leg covers voyaging, language, food, earth ovens, dance, kapa and reflection across 14 stations. Satellite view with selectable walk area and numbered stations.">
@@ -167,8 +167,8 @@ panel.innerHTML='<div class="panel-body"><h2>Start here</h2><p class="sub">Selec
 </script>
 
 <script id="ktheme-js">
-(function(){var KEY='ktheme-'+location.pathname;var cur='original';
-try{cur=localStorage.getItem(KEY)||document.documentElement.getAttribute('data-ktheme')||'original'}catch(e){}
+(function(){var KEY='ktheme-'+location.pathname;var cur='vessel';
+try{cur=localStorage.getItem(KEY)||document.documentElement.getAttribute('data-ktheme')||'vessel'}catch(e){}
 var wrap=document.createElement('label');wrap.id='ktheme-picker';wrap.innerHTML='THEME <select aria-label="Theme"><option value="original">Original</option><option value="vessel">Vessel Ops</option><option value="pirate">Pirate</option><option value="vice">Vice Sunset</option><option value="kualoa">Kualoa</option><option value="plain">Plain</option></select>';
 document.body.appendChild(wrap);var sel=wrap.querySelector('select');sel.value=cur;
 function apply(v){cur=v;if(v==='original')document.documentElement.removeAttribute('data-ktheme');else document.documentElement.setAttribute('data-ktheme',v);try{localStorage.setItem(KEY,v)}catch(e){}}
