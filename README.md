@@ -10,3 +10,5 @@ Walk out past island cultures, turn around at the ocean, and come back along the
 Thank you to Chelsee for pushing the walking tour idea forward.
 
 Live: https://sabertoothlyon.github.io/pilinawalk/
+
+Themes: Original, Vessel Ops, Pirate, Vice Sunset, Kualoa, and Plain — switchable in the corner picker, choice remembered on-device.
