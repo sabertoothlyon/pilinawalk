@@ -1,6 +1,6 @@
 # Pilina Walk
 
-![Pilina Walk](assets/cover.jpg)
+![Pilina Walk](assets/cover.svg)
 
 
 A free, self-guided walk at Kualoa Ranch about pilina, the relationships that connect the Polynesian islands through voyaging, language, food, and shared practices.
